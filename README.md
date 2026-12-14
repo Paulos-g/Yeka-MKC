@@ -231,7 +231,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/yeka-mkc.git
+git clone https://github.com/Paulos-g/Yeka-MKC
 
 cd yeka-mkc
 ```
